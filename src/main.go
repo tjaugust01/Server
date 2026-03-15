@@ -90,6 +90,6 @@ func handleConnection(c net.Conn) {
 
 }
 
-func registerClient(c net.Conn) {
+func authentication(c net.Conn) {
 
 }
